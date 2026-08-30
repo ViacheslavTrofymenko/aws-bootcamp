@@ -1,0 +1,13 @@
+[
+  {
+    "Notification": {
+      "ComparisonOperator": "GREATER_THAN",
+      "NotificationType": "ACTUAL",
+      "Threshold": 80,
+      "ThresholdType": "PERCENTAGE"
+    },
+    "Subscribers": [
+      { "Address": "trofymenko.v.n@gmail.com", "SubscriptionType": "EMAIL" }
+    ]
+  }
+]

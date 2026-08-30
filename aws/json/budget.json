@@ -1,0 +1,18 @@
+{
+  "BudgetLimit": { "Amount": "1", "Unit": "USD" },
+  "BudgetName": "monthly-budget",
+  "BudgetType": "COST",
+  "CostTypes": {
+    "IncludeCredit": false,
+    "IncludeDiscount": true,
+    "IncludeOtherSubscription": true,
+    "IncludeRecurring": true,
+    "IncludeRefund": false,
+    "IncludeSubscription": true,
+    "IncludeSupport": true,
+    "IncludeTax": true,
+    "IncludeUpfront": true,
+    "UseBlended": false
+  },
+  "TimeUnit": "MONTHLY"
+}
